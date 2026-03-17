@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- HEADER ANIMATION -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00d4ff,100:7b2ff7&height=220&section=header&text=RAMANAGANTHAN&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20Developer%20%7C%20AI%20and%20Data%20Engineer%20%7C%20IoT%20Enthusiast&descSize=18&descAlignY=55&descColor=00d4ff"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00d4ff,100:7b2ff7&height=220&section=header&text=RAMANA%20GANTHAN&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20Developer%20%7C%20AI%20and%20Data%20Engineer%20%7C%20IoT%20Enthusiast&descSize=18&descAlignY=55&descColor=00d4ff"/>
 
 <!-- TYPING ANIMATION -->
 <a href="https://git.io/typing-svg">
@@ -36,7 +36,6 @@ focus:
   - IoT & Embedded Systems
   - Computer Vision
   - Agentic AI & LLM Systems
-learning: LangGraph, LangChain, Google ADK, MCP, A2A
 motto: "Code. Innovate. Repeat."
 ```
 
@@ -75,7 +74,10 @@ motto: "Code. Innovate. Repeat."
 <td align="center" width="25%">
 
 ### `AI / ML`
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv&perline=3&theme=dark" />
+<img src="https://skillicons.dev/icons?i=tensorflow,opencv,sklearn&perline=3&theme=dark" />
+<br/><br/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
 
 </td>
 </tr>
@@ -88,12 +90,16 @@ motto: "Code. Innovate. Repeat."
 <img src="https://img.shields.io/badge/Google_ADK-4285F4?style=for-the-badge&logo=google&logoColor=white"/>
 <img src="https://img.shields.io/badge/MCP-00D4FF?style=for-the-badge&logoColor=white"/>
 <img src="https://img.shields.io/badge/A2A-7B2FF7?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/RAG-FF6F00?style=for-the-badge&logoColor=white"/>
 
 </td>
 <td align="center" width="25%">
 
 ### `Database`
-<img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql&perline=3&theme=dark" />
+<img src="https://skillicons.dev/icons?i=postgres,mysql,redis&perline=3&theme=dark" />
+<br/><br/>
+<img src="https://img.shields.io/badge/Neo4j-4581C3?style=for-the-badge&logo=neo4j&logoColor=white"/>
+<img src="https://img.shields.io/badge/ChromaDB-FF6F00?style=for-the-badge&logoColor=white"/>
 
 </td>
 <td align="center" width="25%">
@@ -105,7 +111,7 @@ motto: "Code. Innovate. Repeat."
 <td align="center" width="25%">
 
 ### `IoT`
-<img src="https://skillicons.dev/icons?i=arduino,raspberrypi,linux&perline=3&theme=dark" />
+<img src="https://skillicons.dev/icons?i=arduino,raspberrypi&perline=2&theme=dark" />
 
 </td>
 </tr>
