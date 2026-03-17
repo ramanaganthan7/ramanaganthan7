@@ -1,11 +1,11 @@
 <div align="center">
 
 <!-- HEADER ANIMATION -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00d4ff,100:7b2ff7&height=220&section=header&text=RAMANAGANTHAN&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20Developer%20%7C%20AI%20Engineer%20%7C%20IoT%20Enthusiast&descSize=18&descAlignY=55&descColor=00d4ff"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00d4ff,100:7b2ff7&height=220&section=header&text=RAMANAGANTHAN&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20Developer%20%7C%20AI%20and%20Data%20Engineer%20%7C%20IoT%20Enthusiast&descSize=18&descAlignY=55&descColor=00d4ff"/>
 
 <!-- TYPING ANIMATION -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&multiline=true&repeat=true&width=600&height=100&lines=%E2%9A%A1+Building+Intelligent+Systems;%F0%9F%A4%96+AI+%2B+Web+%2B+IoT+%3D+Innovation;%F0%9F%9A%80+Turning+Ideas+Into+Reality" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&multiline=true&repeat=true&width=600&height=100&lines=Building+Intelligent+Systems;AI+%2B+Web+%2B+IoT+%3D+Innovation;Turning+Ideas+Into+Reality" alt="Typing SVG" />
 </a>
 
 <!-- PROFILE VIEWS -->
@@ -29,14 +29,14 @@
 
 ```yaml
 name: Ramanaganthan
-role: Full Stack Developer & AI Engineer
+role: Full Stack Developer | AI and Data Engineer | IoT Enthusiast
 focus:
   - Artificial Intelligence & ML
   - Full Stack Web Development
   - IoT & Embedded Systems
   - Computer Vision
-currently_building: Pharmacare CRM | Float Chat
-learning: LangGraph, LangChain, Advanced AI Agents
+  - Agentic AI & LLM Systems
+learning: LangGraph, LangChain, Google ADK, MCP, A2A
 motto: "Code. Innovate. Repeat."
 ```
 
@@ -47,7 +47,7 @@ motto: "Code. Innovate. Repeat."
 <!-- TECH STACK -->
 <div align="center">
 
-## ⚡ Tech Arsenal
+## <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> Tech Arsenal
 
 <table>
 <tr>
@@ -61,12 +61,15 @@ motto: "Code. Innovate. Repeat."
 
 ### `Frontend`
 <img src="https://skillicons.dev/icons?i=react,bootstrap,tailwind&perline=3&theme=dark" />
+<br/><br/>
+<img src="https://img.shields.io/badge/Shadcn/UI-000000?style=for-the-badge&logo=shadcnui&logoColor=white"/>
+<img src="https://img.shields.io/badge/CopilotKit-7B2FF7?style=for-the-badge&logo=openai&logoColor=white"/>
 
 </td>
 <td align="center" width="25%">
 
 ### `Backend`
-<img src="https://skillicons.dev/icons?i=nodejs,express,flask&perline=3&theme=dark" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,flask,django&perline=2&theme=dark" />
 
 </td>
 <td align="center" width="25%">
@@ -77,6 +80,16 @@ motto: "Code. Innovate. Repeat."
 </td>
 </tr>
 <tr>
+<td align="center" width="25%">
+
+### `Agentic AI`
+<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
+<img src="https://img.shields.io/badge/Google_ADK-4285F4?style=for-the-badge&logo=google&logoColor=white"/>
+<img src="https://img.shields.io/badge/MCP-00D4FF?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/A2A-7B2FF7?style=for-the-badge&logoColor=white"/>
+
+</td>
 <td align="center" width="25%">
 
 ### `Database`
@@ -95,23 +108,23 @@ motto: "Code. Innovate. Repeat."
 <img src="https://skillicons.dev/icons?i=arduino,raspberrypi,linux&perline=3&theme=dark" />
 
 </td>
-<td align="center" width="25%">
-
-### `Tools`
-<img src="https://skillicons.dev/icons?i=vscode,postman,figma&perline=3&theme=dark" />
-
-</td>
 </tr>
 </table>
+
+<br/>
+
+### <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="20"> Hands-on Experience With
+
+<img src="https://skillicons.dev/icons?i=azure,gcp,aws&theme=dark" />
 
 </div>
 
 ---
 
-<!-- FEATURED PROJECTS -->
+<!-- TOP PROJECTS -->
 <div align="center">
 
-## 🔮 Featured Projects
+## <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="30"> Top Projects
 
 </div>
 
@@ -120,24 +133,24 @@ motto: "Code. Innovate. Repeat."
 <tr>
 <td width="50%">
 
-<h3 align="center">🏥 Pharmacare CRM</h3>
+<h3 align="center">AI-Driven Electricity Demand Projection</h3>
 <p align="center">
-  <a href="https://github.com/ramanaganthan7/Pharmacare-CRM">
+  <a href="https://github.com/ramanaganthan7/AI-Driven-Electricity-Demand-Projection">
     <img src="https://img.shields.io/badge/VIEW_CODE-0d1117?style=for-the-badge&logo=github&logoColor=00d4ff"/>
   </a>
 </p>
-<p align="center"><code>JavaScript</code> — Customer Relationship Management system for pharmaceutical operations</p>
+<p align="center"><code>JavaScript</code> — Predict daily electricity demand for 2025 using environmental factors & AI models</p>
 
 </td>
 <td width="50%">
 
-<h3 align="center">🤖 MIA - Virtual Study Assistant</h3>
+<h3 align="center">ScoreVengers</h3>
 <p align="center">
-  <a href="https://github.com/ramanaganthan7/MIA---Virtual-Study-Assistant">
+  <a href="https://github.com/ramanaganthan7/ScoreVengers">
     <img src="https://img.shields.io/badge/VIEW_CODE-0d1117?style=for-the-badge&logo=github&logoColor=00d4ff"/>
   </a>
 </p>
-<p align="center"><code>Python</code> — AI study assistant using LangGraph, LangSmith, Chroma DB & Google AI Studio</p>
+<p align="center"><code>JavaScript</code> — AI-powered exam tracking with automated test creation, feedback & analytics</p>
 
 </td>
 </tr>
@@ -145,18 +158,7 @@ motto: "Code. Innovate. Repeat."
 <tr>
 <td width="50%">
 
-<h3 align="center">⚡ AI Electricity Demand Projection</h3>
-<p align="center">
-  <a href="https://github.com/ramanaganthan7/AI-Driven-Electricity-Demand-Projection">
-    <img src="https://img.shields.io/badge/VIEW_CODE-0d1117?style=for-the-badge&logo=github&logoColor=00d4ff"/>
-  </a>
-</p>
-<p align="center"><code>JavaScript</code> — Predict electricity demand using environmental factors & AI models</p>
-
-</td>
-<td width="50%">
-
-<h3 align="center">🛡️ Guardians of Comment</h3>
+<h3 align="center">Guardians of Comment</h3>
 <p align="center">
   <a href="https://github.com/ramanaganthan7/Guardians-of-Comment">
     <img src="https://img.shields.io/badge/VIEW_CODE-0d1117?style=for-the-badge&logo=github&logoColor=00d4ff"/>
@@ -165,23 +167,9 @@ motto: "Code. Innovate. Repeat."
 <p align="center"><code>Python</code> — BERT-powered spam & harmful content detection with VirusTotal integration</p>
 
 </td>
-</tr>
-
-<tr>
 <td width="50%">
 
-<h3 align="center">🚦 AI Traffic Light Timer</h3>
-<p align="center">
-  <a href="https://github.com/ramanaganthan7/AI_TRAFFIC_LIGHT_TIMER">
-    <img src="https://img.shields.io/badge/VIEW_CODE-0d1117?style=for-the-badge&logo=github&logoColor=00d4ff"/>
-  </a>
-</p>
-<p align="center"><code>Python</code> — AI-driven traffic light optimization for smart city infrastructure</p>
-
-</td>
-<td width="50%">
-
-<h3 align="center">🚗 Smart Speed Breaker IoT</h3>
+<h3 align="center">Smart Speed Breaker IoT</h3>
 <p align="center">
   <a href="https://github.com/ramanaganthan7/SMART_SPEED_BREAKER_IOT">
     <img src="https://img.shields.io/badge/VIEW_CODE-0d1117?style=for-the-badge&logo=github&logoColor=00d4ff"/>
@@ -195,111 +183,42 @@ motto: "Code. Innovate. Repeat."
 <tr>
 <td width="50%">
 
-<h3 align="center">🎯 ScoreVengers</h3>
+<h3 align="center">Car Auto Finance</h3>
 <p align="center">
-  <a href="https://github.com/ramanaganthan7/ScoreVengers">
+  <a href="https://github.com/ramanaganthan7/Car_Auto_Finance">
     <img src="https://img.shields.io/badge/VIEW_CODE-0d1117?style=for-the-badge&logo=github&logoColor=00d4ff"/>
   </a>
 </p>
-<p align="center"><code>JavaScript</code> — AI exam tracking with automated test creation & analytics</p>
+<p align="center"><code>JavaScript</code> — Automotive finance platform for car loan management</p>
 
 </td>
 <td width="50%">
 
-<h3 align="center">🎓 Course Compass</h3>
+<h3 align="center">Pharmacare CRM</h3>
 <p align="center">
-  <a href="https://github.com/ramanaganthan7/COURSE_COMPASS">
+  <a href="https://github.com/ramanaganthan7/Pharmacare-CRM">
     <img src="https://img.shields.io/badge/VIEW_CODE-0d1117?style=for-the-badge&logo=github&logoColor=00d4ff"/>
   </a>
 </p>
-<p align="center"><code>HTML</code> — AI-powered chatbot for personalized educational path discovery</p>
+<p align="center"><code>JavaScript</code> — Customer Relationship Management system for pharmaceutical operations</p>
 
 </td>
 </tr>
 
 <tr>
-<td width="50%">
+<td width="50%" colspan="2" align="center">
 
-<h3 align="center">💬 Float Chat</h3>
+<h3 align="center">Avatar Mimic</h3>
 <p align="center">
-  <a href="https://github.com/ramanaganthan7/Float-Chat">
+  <a href="https://github.com/ramanaganthan7/Avatar-Mimic">
     <img src="https://img.shields.io/badge/VIEW_CODE-0d1117?style=for-the-badge&logo=github&logoColor=00d4ff"/>
   </a>
 </p>
-<p align="center"><code>Python</code> — Real-time chat application</p>
-
-</td>
-<td width="50%">
-
-<h3 align="center">✋ Real-Time Finger Counter</h3>
-<p align="center">
-  <a href="https://github.com/ramanaganthan7/Real-Time-Finger-Counter">
-    <img src="https://img.shields.io/badge/VIEW_CODE-0d1117?style=for-the-badge&logo=github&logoColor=00d4ff"/>
-  </a>
-</p>
-<p align="center"><code>Python</code> — Computer vision finger counting using live webcam feeds</p>
+<p align="center"><code>Python</code> — LipSync avatar animation system</p>
 
 </td>
 </tr>
 </table>
-</div>
-
----
-
-<!-- MORE PROJECTS -->
-<div align="center">
-
-<details>
-<summary><b>📂 View All Projects</b></summary>
-<br/>
-
-| Project | Tech | Description |
-|---------|------|-------------|
-| [Keeper App](https://github.com/ramanaganthan7/KEEPER_APP) | `JavaScript` | Google Keep-style note-taking app |
-| [Family Travel Tracker](https://github.com/ramanaganthan7/FAMILY_TRAVEL_TRACKER) | `EJS` | Track family travel destinations |
-| [To Do List](https://github.com/ramanaganthan7/TO_DO_LIST) | `EJS` | Full-stack task management app |
-| [Simon Game](https://github.com/ramanaganthan7/SIMON_GAME_CHALLENGE) | `JavaScript` | Classic Simon memory game |
-| [User Task Manager](https://github.com/ramanaganthan7/User_task_manager) | `TypeScript` | Task management with TypeScript |
-| [License Plate Blurring](https://github.com/ramanaganthan7/License-Plate-Blurring) | `Python` | Privacy-focused plate detection & blur |
-| [Avatar Mimic](https://github.com/ramanaganthan7/Avatar-Mimic) | `Python` | Avatar animation system |
-| [Car Auto Finance](https://github.com/ramanaganthan7/Car_Auto_Finance) | `JavaScript` | Automotive finance platform |
-| [Python Question Generator](https://github.com/ramanaganthan7/Python-Question-Generator) | `JavaScript` | Auto-generate Python quiz questions |
-| [Portfolio](https://github.com/ramanaganthan7/Portfolio-) | `HTML` | Personal portfolio website |
-| [Car Rental Landing Page](https://github.com/ramanaganthan7/Car_rental_Landing_webpage) | `HTML` | Car rental service UI |
-| [CSS Grid Calculator](https://github.com/ramanaganthan7/Calculator_Useing_CSS_grid) | `HTML` | Calculator built with CSS Grid |
-
-</details>
-
-</div>
-
----
-
-<!-- GITHUB STATS -->
-<div align="center">
-
-## 📊 GitHub Analytics
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=ramanaganthan7&show_icons=true&theme=radical&bg_color=0d1117&title_color=00d4ff&icon_color=7b2ff7&text_color=ffffff&border_color=1a1a2e&hide_border=false&count_private=true" alt="GitHub Stats"/>
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=ramanaganthan7&theme=radical&background=0d1117&ring=00d4ff&fire=7b2ff7&currStreakLabel=00d4ff&sideLabels=ffffff&border=1a1a2e" alt="GitHub Streak"/>
-
-<br/>
-
-<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ramanaganthan7&layout=compact&theme=radical&bg_color=0d1117&title_color=00d4ff&text_color=ffffff&border_color=1a1a2e&langs_count=8" alt="Top Languages"/>
-
-<br/><br/>
-
-<!-- ACTIVITY GRAPH -->
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=ramanaganthan7&bg_color=0d1117&color=00d4ff&line=7b2ff7&point=00d4ff&area=true&area_color=7b2ff7&hide_border=true" alt="Activity Graph"/>
-
-</div>
-
----
-
-<!-- TROPHY -->
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=ramanaganthan7&theme=algolia&no-frame=true&no-bg=true&column=7&margin-w=10" alt="Trophies"/>
-
 </div>
 
 ---
@@ -317,11 +236,23 @@ motto: "Code. Innovate. Repeat."
 
 ---
 
+<!-- TROPHY -->
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=ramanaganthan7&theme=algolia&no-frame=true&no-bg=true&column=7&margin-w=10" alt="Trophies"/>
+
+</div>
+
+---
+
 <!-- CONNECT -->
 <div align="center">
 
-## 🌐 Connect With Me
+## <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="30"> Connect With Me
 
+<a href="https://www.linkedin.com/in/ramanaganthans/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
 <a href="https://github.com/ramanaganthan7">
   <img src="https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=00d4ff" alt="GitHub"/>
 </a>
