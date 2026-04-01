@@ -8,8 +8,9 @@
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&multiline=true&repeat=true&width=600&height=100&lines=Building+Intelligent+Systems;AI+%2B+Web+%2B+IoT+%3D+Innovation;Turning+Ideas+Into+Reality" alt="Typing SVG" />
 </a>
 
-<!-- PROFILE VIEWS -->
 <br/>
+
+<!-- PROFILE VIEWS -->
 <img src="https://komarev.com/ghpvc/?username=ramanaganthan7&style=for-the-badge&color=00d4ff&labelColor=0d1117&label=PROFILE+VIEWS" alt="Profile Views"/>
 <a href="https://github.com/ramanaganthan7?tab=followers">
   <img src="https://img.shields.io/github/followers/ramanaganthan7?style=for-the-badge&color=7b2ff7&labelColor=0d1117&label=Followers" alt="Followers"/>
@@ -20,10 +21,14 @@
 
 </div>
 
-<!-- ABOUT SECTION -->
 <br/>
 
-<img align="right" width="300" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" alt="Coding GIF"/>
+<!-- ABOUT SECTION -->
+<div align="center">
+  <img width="280" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" alt="Coding GIF"/>
+</div>
+
+<br/>
 
 ## `> whoami`
 
@@ -39,8 +44,6 @@ focus:
 motto: "Code. Innovate. Repeat."
 ```
 
-<br clear="right"/>
-
 ---
 
 <!-- TECH STACK -->
@@ -50,13 +53,13 @@ motto: "Code. Innovate. Repeat."
 
 <table>
 <tr>
-<td align="center" width="25%">
+<td align="center" width="50%">
 
 ### `Languages`
-<img src="https://skillicons.dev/icons?i=js,ts,python,cpp,html,css&perline=3&theme=dark" />
+<img src="https://skillicons.dev/icons?i=js,ts,python,cpp,html,css&perline=6&theme=dark" />
 
 </td>
-<td align="center" width="25%">
+<td align="center" width="50%">
 
 ### `Frontend`
 <img src="https://skillicons.dev/icons?i=react,bootstrap,tailwind&perline=3&theme=dark" />
@@ -65,13 +68,15 @@ motto: "Code. Innovate. Repeat."
 <img src="https://img.shields.io/badge/CopilotKit-7B2FF7?style=for-the-badge&logo=openai&logoColor=white"/>
 
 </td>
-<td align="center" width="25%">
+</tr>
+<tr>
+<td align="center" width="50%">
 
 ### `Backend`
-<img src="https://skillicons.dev/icons?i=nodejs,express,flask,django&perline=2&theme=dark" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,flask,django&perline=4&theme=dark" />
 
 </td>
-<td align="center" width="25%">
+<td align="center" width="50%">
 
 ### `AI / ML`
 <img src="https://skillicons.dev/icons?i=tensorflow,opencv,sklearn&perline=3&theme=dark" />
@@ -82,7 +87,7 @@ motto: "Code. Innovate. Repeat."
 </td>
 </tr>
 <tr>
-<td align="center" width="25%">
+<td align="center" width="50%">
 
 ### `Agentic AI`
 <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
@@ -93,7 +98,7 @@ motto: "Code. Innovate. Repeat."
 <img src="https://img.shields.io/badge/RAG-FF6F00?style=for-the-badge&logoColor=white"/>
 
 </td>
-<td align="center" width="25%">
+<td align="center" width="50%">
 
 ### `Database`
 <img src="https://skillicons.dev/icons?i=postgres,mysql,redis&perline=3&theme=dark" />
@@ -102,13 +107,15 @@ motto: "Code. Innovate. Repeat."
 <img src="https://img.shields.io/badge/ChromaDB-FF6F00?style=for-the-badge&logoColor=white"/>
 
 </td>
-<td align="center" width="25%">
+</tr>
+<tr>
+<td align="center" width="50%">
 
 ### `DevOps`
 <img src="https://skillicons.dev/icons?i=git,github,docker&perline=3&theme=dark" />
 
 </td>
-<td align="center" width="25%">
+<td align="center" width="50%">
 
 ### `IoT`
 <img src="https://skillicons.dev/icons?i=arduino,raspberrypi&perline=2&theme=dark" />
@@ -132,9 +139,6 @@ motto: "Code. Innovate. Repeat."
 
 ## <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="30"> Top Projects
 
-</div>
-
-<div align="center">
 <table>
 <tr>
 <td width="50%">
@@ -145,7 +149,7 @@ motto: "Code. Innovate. Repeat."
     <img src="https://img.shields.io/badge/VIEW_CODE-0d1117?style=for-the-badge&logo=github&logoColor=00d4ff"/>
   </a>
 </p>
-<p align="center"><code>JavaScript</code> — Predict daily electricity demand for 2025 using environmental factors & AI models</p>
+<p align="center"><code>Python</code> — Predict daily electricity demand using environmental factors & AI models</p>
 
 </td>
 <td width="50%">
@@ -160,7 +164,6 @@ motto: "Code. Innovate. Repeat."
 
 </td>
 </tr>
-
 <tr>
 <td width="50%">
 
@@ -185,7 +188,6 @@ motto: "Code. Innovate. Repeat."
 
 </td>
 </tr>
-
 <tr>
 <td width="50%">
 
@@ -206,11 +208,10 @@ motto: "Code. Innovate. Repeat."
     <img src="https://img.shields.io/badge/VIEW_CODE-0d1117?style=for-the-badge&logo=github&logoColor=00d4ff"/>
   </a>
 </p>
-<p align="center"><code>JavaScript</code> — Customer Relationship Management system for pharmaceutical operations</p>
+<p align="center"><code>JavaScript</code> — CRM system for pharmaceutical operations</p>
 
 </td>
 </tr>
-
 <tr>
 <td width="50%" colspan="2" align="center">
 
@@ -225,6 +226,7 @@ motto: "Code. Innovate. Repeat."
 </td>
 </tr>
 </table>
+
 </div>
 
 ---
@@ -235,17 +237,8 @@ motto: "Code. Innovate. Repeat."
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg" />
-  <img alt="Snake animation" src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" />
+  <img alt="Snake animation" src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%"/>
 </picture>
-
-</div>
-
----
-
-<!-- TROPHY -->
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=ramanaganthan7&theme=algolia&no-frame=true&no-bg=true&column=7&margin-w=10" alt="Trophies"/>
 
 </div>
 
@@ -265,7 +258,7 @@ motto: "Code. Innovate. Repeat."
 
 <br/><br/>
 
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Random Dev Quote"/>
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Random Dev Quote" width="100%"/>
 
 </div>
 
